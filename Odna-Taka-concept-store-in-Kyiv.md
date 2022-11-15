@@ -1,0 +1,2 @@
+First Ukrainian Resale brand Odna Taka. It's a concept store where you can buy clothes from known fashion brands and fashion houses. ODNA TAKA is a resale boutique, where you can choose things from premium brands at an affordable prices
+[Одна Така магазин брендового одягу](https://www.odnataka.com.ua/)
